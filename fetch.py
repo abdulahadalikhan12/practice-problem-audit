@@ -14,7 +14,11 @@ CACHE = pathlib.Path(__file__).parent / "_pages"
 
 
 def get(url):
-    path = CACHE / (url.rsplit("/", 1)[-1] + ".html")
+    # The file name comes from a remote page, so accept nothing but a plain slug on this site.
+    slug = re.fullmatch(r"https://www\.infinilearn\.com/standards/common-core/([a-z0-9-]+)", url)
+    if not slug:
+        raise ValueError(f"unexpected URL in the sitemap: {url!r}")
+    path = CACHE / f"{slug[1]}.html"
     if not path.exists():
         request = urllib.request.Request(url, headers={"User-Agent": "practice-problem-audit"})
         with urllib.request.urlopen(request, timeout=30) as r:
