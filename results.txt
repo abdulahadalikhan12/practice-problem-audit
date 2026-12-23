@@ -1,0 +1,23 @@
+1374 problems, 1234 with four options
+
+answer missing from options: 0; repeated options: 0
+plain arithmetic recomputed: 48, wrong: 0
+position of the answer (1st to 4th): [310, 301, 309, 314] 
+
+608 problems with four different numbers. The answer is the
+  smallest         101   16.6%
+  second smallest  274   45.1%
+  second largest   197   32.4%
+  largest           36    5.9%
+
+rule learned on half the pages: always pick the second smallest
+on the other half: 143 of 304 right (47.0%); blind guessing is 25%, p = 9e-17
+
+by grade, share where the answer is second smallest / largest
+  grade 2:  48% /  4%  (n=105)
+  grade 3:  58% /  1%  (n=88)
+  grade 4:  41% /  5%  (n=106)
+  grade 5:  36% / 13%  (n=83)
+  grade 6:  49% /  6%  (n=77)
+  grade 7:  37% /  9%  (n=68)
+  grade 8:  54% /  4%  (n=56)
